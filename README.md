@@ -1,4 +1,4 @@
-# Freedoom-Warbrute
+# FD-Warbrute
 An alternative Cyberdemon replacement patch for Freedoom, using the previously rejected Toad Monster spriteset (now renamed to Warbrute).
 
 The patch follows Doom lump names and enables play of Doom maps that require the exact names, such as The Unholy Trinity.
