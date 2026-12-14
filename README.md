@@ -1,3 +1,5 @@
+<img width="242" height="364" alt="Screenshot" src="screenshot.png" />
+
 # FD-Warbrute
 An alternative Cyberdemon replacement patch for Freedoom, using the previously rejected Toad Monster spriteset (now renamed to Warbrute).
 
