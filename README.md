@@ -4,7 +4,7 @@ An alternative Cyberdemon replacement patch for Freedoom, using the previously r
 This patch is not affiliated with the Freedoom project in any way.
 
 ## What it does
-It is intended for people who dislike Freedppm's Assault Tripod design, want better mod compatibility, or just want to have a monster with better movement telegraphing.
+It is intended for people who dislike Freedoom's Assault Tripod design, want better mod compatibility, or just want to have a bipedal monster with better movement telegraphing.
 
 ## Installation
 * Grab a zip file of this repo
