@@ -8,7 +8,7 @@ It is intended for people who dislike Freedoom's Assault Tripod design, want bet
 
 ## Installation
 * Grab a zip file of this repo
-* Run the included warbrute.wad file with a source port of your choice. Compatible with Chocolate Doom and others.
+* Extract and run the included warbrute.wad file with a source port of your choice. Compatible with Chocolate Doom and others.
 
 (It is advisable to put the patch in the autoload section of your port, so that you won't have to re-apply it every time.)
 
